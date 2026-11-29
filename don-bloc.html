@@ -1,0 +1,62 @@
+<!-- ============================================================
+  don.html : à coller À LA PLACE du bloc « Comment donner »
+  (remplace le bouton « Demander les coordonnées… » et la phrase
+  « Les modalités de don sont en cours de finalisation »)
+  Le style est inclus et isolé (préfixe .rh-) : il fonctionne avec votre thème.
+  ⚠ Remplacez tous les textes « À COMPLÉTER » par vos vraies coordonnées
+  avant de publier. N'inventez aucun numéro.
+  ============================================================ -->
+<style>
+.rh-don{--v:#14701f;--b:#cfd8d0;--t:inherit;max-width:44rem;margin:2rem auto}
+@media (prefers-color-scheme:dark){.rh-don{--v:#6fcf7e;--b:#3a4a3d}}
+.rh-don h2{margin:0 0 .5rem}
+.rh-montants{display:grid;gap:.6rem;margin:1rem 0;padding:0;list-style:none}
+@media(min-width:36rem){.rh-montants{grid-template-columns:repeat(3,1fr)}}
+.rh-montants li{border:1px solid var(--b);border-radius:8px;padding:.8rem 1rem}
+.rh-montants strong{display:block;color:var(--v);font-size:1.25rem}
+.rh-moyen{border:1px solid var(--b);border-radius:8px;padding:1rem;margin:1rem 0}
+.rh-moyen h3{margin:0 0 .4rem}
+.rh-moyen dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}
+.rh-moyen dt{font-weight:600}
+.rh-moyen dd{margin:0;overflow-wrap:anywhere}
+.rh-bouton{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;background:var(--v);color:#fff;font-weight:600;text-decoration:none}
+.rh-bouton:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.rh-note{font-size:.95rem;opacity:.85}
+</style>
+
+<section class="rh-don" aria-labelledby="rh-comment">
+  <h2 id="rh-comment">Comment donner</h2>
+  <p>Chaque don, même modeste, aide directement une personne de Rumonge.</p>
+
+  <ul class="rh-montants">
+    <li><strong>10 €</strong>À COMPLÉTER : ce que finance ce montant</li>
+    <li><strong>25 €</strong>À COMPLÉTER : ce que finance ce montant</li>
+    <li><strong>50 €</strong>À COMPLÉTER : ce que finance ce montant</li>
+  </ul>
+
+  <div class="rh-moyen">
+    <h3>Virement bancaire (depuis l’étranger)</h3>
+    <dl>
+      <dt>Bénéficiaire</dt><dd>À COMPLÉTER : nom exact du compte</dd>
+      <dt>IBAN</dt><dd>À COMPLÉTER</dd>
+      <dt>BIC / SWIFT</dt><dd>À COMPLÉTER</dd>
+      <dt>Communication</dt><dd>« Don Rumonge Halisi » + votre nom</dd>
+    </dl>
+  </div>
+
+  <div class="rh-moyen">
+    <h3>Mobile Money (au Burundi)</h3>
+    <dl>
+      <dt>Lumicash</dt><dd>À COMPLÉTER</dd>
+      <dt>Ecocash</dt><dd>À COMPLÉTER</dd>
+      <dt>Nom du titulaire</dt><dd>À COMPLÉTER</dd>
+    </dl>
+  </div>
+
+  <!-- Optionnel : si vous créez un lien de paiement en ligne (HelloAsso, PayPal.me, Stripe Payment Link),
+       décommentez et mettez l'URL.
+  <p><a class="rh-bouton" href="URL_DU_LIEN_DE_PAIEMENT">Donner en ligne</a></p>
+  -->
+
+  <p class="rh-note">Après votre don, écrivez-nous via la <a href="contact.html">page Contact</a> pour recevoir un accusé de réception. Les dons importants sont soumis à l’approbation de l’Assemblée Générale.</p>
+</section>
