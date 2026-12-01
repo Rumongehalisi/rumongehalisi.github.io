@@ -50,11 +50,12 @@ function uri(s){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s)
 
 /* ===== RESEAUX SOCIAUX : seuls les liens renseignés s'affichent ===== */
 var nets=[['Facebook',FACEBOOK],['Instagram',INSTAGRAM],['TikTok',TIKTOK],['YouTube',YOUTUBE],['X',TWITTER],['Pinterest',PINTEREST],['WhatsApp',WHATSAPP?'https://wa.me/'+WHATSAPP:''],['Email',EMAIL?'mailto:'+EMAIL:'']].filter(function(n){return SHOW_EMPTY||n[1]});
-function social(border){
- if(!nets.length)return null;
+function social(border,withContact){
+ var list=withContact?nets:nets.filter(function(n){return n[0]!=='WhatsApp'&&n[0]!=='Email'});
+ if(!list.length)return null;
  var w=document.createElement('div');
  w.style.cssText='display:flex;flex-wrap:wrap;gap:12px;align-items:center';
- nets.forEach(function(n){
+ list.forEach(function(n){
   var el=document.createElement(n[1]?'a':'span');
   if(n[1]){el.href=n[1];el.target=n[0]==='Email'?'_self':'_blank';el.rel='noopener'}
   el.title=n[0]==='Email'&&EMAIL?EMAIL:n[0]+(n[1]?'':(SW?' – inakuja hivi karibuni':EN?' – coming soon':' – bientôt'));el.setAttribute('aria-label',n[0]);
@@ -189,7 +190,7 @@ if(document.getElementById('send')||/contact/.test(location.pathname)){
  /* e-mail : affiché uniquement via l'icône ronde (réseaux) */
  if(TELEPHONE)lines.push('📞 <a href="tel:'+TELEPHONE.replace(/[^+\d]/g,'')+'">'+TELEPHONE+'</a>');
  if(lines.length){var p=document.createElement('p');p.innerHTML=lines.join('<br>');box.appendChild(p)}
- var socC=social('#14701f');if(socC)box.appendChild(socC);
+ var socC=social('#14701f',true);if(socC)box.appendChild(socC);
  if(tgt&&tgt.parentNode)tgt.parentNode.insertBefore(box,tgt.nextSibling);
 }
 
