@@ -51,7 +51,7 @@ function uri(s){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s)
 /* ===== RESEAUX SOCIAUX : seuls les liens renseignés s'affichent ===== */
 var nets=[['Facebook',FACEBOOK],['Instagram',INSTAGRAM],['TikTok',TIKTOK],['YouTube',YOUTUBE],['X',TWITTER],['Pinterest',PINTEREST],['WhatsApp',WHATSAPP?'https://wa.me/'+WHATSAPP:''],['Email',EMAIL?'mailto:'+EMAIL:'']].filter(function(n){return SHOW_EMPTY||n[1]});
 function social(border,withContact){
- var list=withContact?nets:nets.filter(function(n){return n[0]!=='WhatsApp'&&n[0]!=='Email'});
+ var list=nets.filter(function(n){var c=(n[0]==='WhatsApp'||n[0]==='Email');return withContact?c:!c});
  if(!list.length)return null;
  var w=document.createElement('div');
  w.style.cssText='display:flex;flex-wrap:wrap;gap:12px;align-items:center';
@@ -179,7 +179,7 @@ if(mn&&nav){
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
 }
 
-/* ===== PAGE CONTACT : email + réseaux sous "Siège social" ===== */
+/* ===== PAGE CONTACT : WhatsApp + e-mail sous "Siège social" (les réseaux sociaux restent dans le pied de page) ===== */
 if(document.getElementById('send')||/contact/.test(location.pathname)){
  var tgt=null;
  document.querySelectorAll('p,div,li').forEach(function(e){
@@ -190,7 +190,10 @@ if(document.getElementById('send')||/contact/.test(location.pathname)){
  /* e-mail : affiché uniquement via l'icône ronde (réseaux) */
  if(TELEPHONE)lines.push('📞 <a href="tel:'+TELEPHONE.replace(/[^+\d]/g,'')+'">'+TELEPHONE+'</a>');
  if(lines.length){var p=document.createElement('p');p.innerHTML=lines.join('<br>');box.appendChild(p)}
- var socC=social('#14701f',true);if(socC)box.appendChild(socC);
+ var socC=social('#14701f',true);
+ if(socC){var lb=document.createElement('p');lb.style.cssText='margin:0 0 10px;font-weight:600';
+  lb.textContent=SW?'Tuandikie kwa WhatsApp, barua pepe au kupitia fomu :':EN?'Write to us on WhatsApp, by email or with the form:':'Écrivez-nous par WhatsApp, par e-mail ou via le formulaire :';
+  box.appendChild(lb);box.appendChild(socC)}
  if(tgt&&tgt.parentNode)tgt.parentNode.insertBefore(box,tgt.nextSibling);
 }
 
