@@ -1,0 +1,85 @@
+<!-- SECTION COMITÉ EXÉCUTIF (SW) — à coller dans sw-about.html, dans <main id="main"> -->
+
+<style>
+  .comite { padding: 3rem 1rem; max-width: 1100px; margin: 0 auto; }
+  .comite h2 { margin: 0 0 .5rem; }
+  .comite-intro { max-width: 60ch; margin: 0 0 2.2rem; color: #444; }
+
+  .comite-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2.2rem 1.5rem;
+    list-style: none; padding: 0; margin: 0;
+  }
+  .membre { text-align: center; }
+
+  .membre img,
+  .membre .avatar {
+    width: 170px; height: 170px;
+    border-radius: 18%;                 /* carré arrondi : ne coupe pas le haut de la tête */
+    border: 4px solid #14701f;
+    display: block; margin: 0 auto .9rem;
+  }
+  .membre img { object-fit: cover; object-position: center top; background: #e8f1e9; }
+
+  /* Pas encore de photo : initiales */
+  .membre .avatar {
+    display: flex; align-items: center; justify-content: center;
+    background: #e8f1e9; color: #14701f;
+    font-size: 2.6rem; font-weight: 700; letter-spacing: .04em;
+  }
+
+  .membre-nom  { margin: 0; font-size: 1.05rem; font-weight: 700; }
+  .membre-role { margin: .25rem 0 0; color: #14701f; font-weight: 600; font-size: .95rem; }
+
+  /* Président : première ligne, plus grand */
+  .membre--president { grid-column: 1 / -1; }
+  .membre--president img { width: 210px; height: 210px; }
+  .membre--president .membre-nom { font-size: 1.25rem; }
+
+  @media (prefers-color-scheme: dark) {
+    .comite-intro { color: #c9c9c9; }
+    .membre-role { color: #6fcf7c; }
+    .membre img, .membre .avatar { border-color: #6fcf7c; }
+    .membre .avatar { background: #1f2a21; color: #6fcf7c; }
+  }
+</style>
+
+<section class="comite" aria-labelledby="titre-comite">
+  <h2 id="titre-comite">Kamati yetu ya utendaji</h2>
+  <p class="comite-intro">Watu wanaoongoza Chama cha Rumonge Halisi na kutoa taarifa kuhusu shughuli zake.</p>
+
+  <ul class="comite-grille">
+    <li class="membre membre--president">
+      <img src="images/comite/nsengiyumva-rashidi.webp"
+           alt="Picha ya NSENGIYUMVA Rashidi Rudonya, Rais na mwakilishi wa kisheria"
+           width="210" height="210" loading="lazy">
+      <p class="membre-nom">NSENGIYUMVA Rashidi Rudonya</p>
+      <p class="membre-role">Rais na mwakilishi wa kisheria</p>
+    </li>
+    <li class="membre">
+      <img src="images/comite/nyandwi-shabani.webp"
+           alt="Picha ya NYANDWI Shabani, Makamu wa Rais"
+           width="170" height="170" loading="lazy">
+      <p class="membre-nom">NYANDWI Shabani</p>
+      <p class="membre-role">Makamu wa Rais</p>
+    </li>
+    <li class="membre">
+      <div class="avatar" role="img" aria-label="Picha ya GASIGA Ramazani itaongezwa baadaye">GR</div>
+      <p class="membre-nom">GASIGA Ramazani</p>
+      <p class="membre-role">Katibu</p>
+    </li>
+    <li class="membre">
+      <img src="images/comite/ntimugutunga-shabani.webp"
+           alt="Picha ya NTIMUGUTUNGA Shabani, Mweka Hazina"
+           width="170" height="170" loading="lazy">
+      <p class="membre-nom">NTIMUGUTUNGA Shabani</p>
+      <p class="membre-role">Mweka Hazina</p>
+    </li>
+    <li class="membre">
+      <div class="avatar" role="img" aria-label="Picha ya NDUWIMANA Acheni itaongezwa baadaye">NA</div>
+      <p class="membre-nom">NDUWIMANA Acheni</p>
+      <p class="membre-role">Mshauri</p>
+    </li>
+  </ul>
+</section>
