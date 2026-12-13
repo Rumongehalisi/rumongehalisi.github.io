@@ -54,3 +54,5 @@ footer a.fb:hover{color:#4c8ef7}
 nav a{white-space:nowrap}.nav-urai img{flex:none}nav .btn{flex:none}
 
 .pres{display:grid;gap:22px;align-items:center;margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:20px}@media(min-width:700px){.pres{grid-template-columns:200px 1fr}}.pres img{width:100%;max-width:200px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:3px solid var(--gold);justify-self:center}.pres h3{font-size:22px;margin:4px 0 6px}.pres p{margin:0;color:var(--muted)}
+
+.don-mobile{display:none}@media(max-width:1180px){header .don-mobile{display:inline-block;margin-left:auto;padding:7px 12px;font-size:13px;white-space:nowrap}}@media(max-width:420px){.brand small{display:none}.brand{font-size:13px}.brand img{height:38px}header .wrap{gap:8px;padding:0 12px}}

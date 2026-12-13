@@ -16,7 +16,7 @@ var TWITTER="https://x.com/RumongeHalisi";
 var LINKEDIN="";
 var TELEPHONE="";
 /* true = les 5 icônes s'affichent toujours (celles sans lien sont grisées au clic) ; false = seulement celles avec un lien */
-var SHOW_EMPTY=true;
+var SHOW_EMPTY=false;
 /* Lien Formspree : envoi du formulaire de contact */
 var FORMSPREE="https://formspree.io/f/xeagpoby";
 /* Moyens de don (page Don). Chaque ligne : i = icône ("mobile" ou "bank"), t = titre, d = détail, te / de = version anglaise.
@@ -239,4 +239,12 @@ if(s)s.onclick=function(){
  if(WHATSAPP){window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(sj+' : '+body),'_blank','noopener');return}
  say('Le formulaire n’est pas encore configuré.','The form is not configured yet.',1,'Fomu bado haijawekwa tayari.');
 };
+})();
+
+/* Bouton « Don » toujours visible sur téléphone et tablette */
+(function(){
+ var m=document.querySelector('header .menu'),d=document.querySelector('nav a[href$="don.html"]');
+ if(!m||!d)return;
+ var a=d.cloneNode(true);a.className='btn don-mobile';
+ m.parentNode.insertBefore(a,m);
 })();

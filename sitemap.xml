@@ -1,51 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://rumongehalisi.github.io/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://rumongehalisi.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rumongehalisi.github.io/en-index.html"/>
-    <xhtml:link rel="alternate" hreflang="sw" href="https://rumongehalisi.github.io/sw-index.html"/>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/about.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/mission.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/vision.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/valeurs.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/urai.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/actualites.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/aider.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/rapports.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/partenaires.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/don.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://rumongehalisi.github.io/don.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rumongehalisi.github.io/en-don.html"/>
-    <xhtml:link rel="alternate" hreflang="sw" href="https://rumongehalisi.github.io/sw-don.html"/>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/confidentialite.html</loc>
-  </url>
-  <url>
-    <loc>https://rumongehalisi.github.io/cgu.html</loc>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://rumongehalisi.github.io/about.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/actualites.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/aider.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/cgu.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/confidentialite.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/contact.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/don.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-about.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-actualites.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-aider.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-cgu.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-confidentialite.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-contact.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-don.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-index.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-mission.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-partenaires.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-rapports.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-urai.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-valeurs.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/en-vision.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/</loc></url>
+<url><loc>https://rumongehalisi.github.io/mission.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/partenaires.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/rapports.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-about.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-actualites.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-aider.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-cgu.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-confidentialite.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-contact.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-don.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-index.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-mission.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-partenaires.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-rapports.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-urai.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-valeurs.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/sw-vision.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/urai.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/valeurs.html</loc></url>
+<url><loc>https://rumongehalisi.github.io/vision.html</loc></url>
 </urlset>
