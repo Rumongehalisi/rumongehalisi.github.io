@@ -6,3 +6,4 @@
 - Les pages EN et SW sont générées automatiquement. Après toute modification d'une page française :
   `python3 tools/build_langs.py` (nécessite `pip install beautifulsoup4`), puis publier les fichiers `en-*.html`, `sw-*.html` et `sitemap.xml`.
 - Les traductions swahili sont dans `tools/sw_strings.py` (à faire relire par un locuteur natif).
+- 
